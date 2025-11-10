@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Romdent Clinic Manager",
+  "description": "A comprehensive web application for managing a dental imaging clinic's workflow, including role-based access for admins, secretaries, and doctors to handle patient orders, track performance, and manage a doctor rewards system.",
+  "requestFramePermissions": []
+}
